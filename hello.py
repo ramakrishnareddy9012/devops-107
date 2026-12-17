@@ -1,1 +1,1 @@
-print("Hello, world!")
+print("Github repository updated sucessfully")
